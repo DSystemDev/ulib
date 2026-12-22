@@ -31,7 +31,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.audio.proto;
 
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 
 enum ulong SYS_AUDIO_COUNT    = SYS_EXT3 + 0;
 enum ulong SYS_AUDIO_INFO     = SYS_EXT3 + 1;

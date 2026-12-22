@@ -25,9 +25,9 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.sys3;
+module ulib.sys.sys3;
 
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 
 // System calls group 3 (300-399): network and sockets control
 enum ulong SYS_GROUP3      = 300;

@@ -27,13 +27,13 @@ DEALINGS IN THE SOFTWARE.
 */
 
 /**
- * Minimal D runtime for DIOS user programs.
+ * Minimal D runtime for Cronus user programs.
  */
 module object;
 
-import ulib.sys.dios.syscall;
-import ulib.sys.dios.alloc;
-import ulib.sys.dios.mem;
+import ulib.sys.syscall;
+import ulib.sys.alloc;
+import ulib.sys.mem;
 import ulib.core.io;
 import ulib.core.traits;
 import ulib.core.process;

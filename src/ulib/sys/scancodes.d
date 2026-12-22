@@ -34,7 +34,7 @@ DEALINGS IN THE SOFTWARE.
  * License: $(LINK2 https://boost.org/LICENSE_1_0.txt, Boost License 1.0).
  * Authors: Timur Gafarov
  */
-module ulib.sys.dios.scancodes;
+module ulib.sys.scancodes;
 
 enum uint SC_EXT = 0x100;
 

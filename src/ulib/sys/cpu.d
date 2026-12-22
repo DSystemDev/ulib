@@ -25,19 +25,13 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios;
+module ulib.sys.cpu;
 
-public
+public import ulib.sys.syscall;
+
+__gshared cpuFeatures = 0;
+
+void _getCPUFeatures() nothrow @nogc
 {
-    import ulib.sys.dios.alloc;
-    import ulib.sys.dios.channel;
-    import ulib.sys.dios.cpu;
-    import ulib.sys.dios.elf;
-    import ulib.sys.dios.io;
-    import ulib.sys.dios.ipc;
-    import ulib.sys.dios.mem;
-    import ulib.sys.dios.notification;
-    import ulib.sys.dios.powerctl;
-    import ulib.sys.dios.scancodes;
-    import ulib.sys.dios.syscall;
+    cpuFeatures = ucpuFeatures();
 }

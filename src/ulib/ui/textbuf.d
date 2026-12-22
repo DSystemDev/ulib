@@ -32,7 +32,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.ui.textbuf;
 
-import ulib.sys.dios.alloc;
+import ulib.sys.alloc;
 
 struct TextBuf
 {

@@ -25,14 +25,15 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.io;
+module ulib.sys.io;
 
-import ulib.sys.dios.syscall;
-import ulib.libc.string;
 import core.stdc.stdarg;
 import ldc.llvmasm;
+
 import ulib.core.atomic;
 import ulib.core.mutex;
+import ulib.sys.syscall;
+import ulib.libc.string;
 
 __gshared uint _stdoutFloatPrecision = 6;
 

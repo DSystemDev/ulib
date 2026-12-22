@@ -31,7 +31,7 @@ module ulib.gfx.textcell;
  * Fixed-cell text rendering.
  */
 
-import ulib.sys.dios;
+import ulib.sys;
 import ulib.gfx.canvas;
 import ulib.gfx.truetype;
 import ulib.gfx.text: TextFont, blendSubpixel, floorDiv3;

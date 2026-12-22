@@ -31,7 +31,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.core.file;
 
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 import ulib.time.datetime;
 import ulib.libc.errno;
 import ulib.text.encodings;

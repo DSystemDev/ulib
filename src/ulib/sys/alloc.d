@@ -30,11 +30,11 @@ DEALINGS IN THE SOFTWARE.
  * Heap allocator.
  * Public operations serialize access to the shared state.
  */
-module ulib.sys.dios.alloc;
+module ulib.sys.alloc;
 
 import ldc.llvmasm;
-import ulib.sys.dios.syscall;
-import ulib.sys.dios.mem;
+import ulib.sys.syscall;
+import ulib.sys.mem;
 import ulib.core.atomic;
 import ulib.core.mutex;
 

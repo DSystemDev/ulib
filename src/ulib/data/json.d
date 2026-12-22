@@ -36,7 +36,6 @@ DEALINGS IN THE SOFTWARE.
 module ulib.data.json;
 
 import ulib.core.io;
-//import ulib.core.file;
 import ulib.core.memory;
 import ulib.core.ownership;
 import ulib.core.compound;

@@ -33,7 +33,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.ui.widgets.textfield;
 
-import ulib.sys.dios.scancodes;
+import ulib.sys.scancodes;
 import ulib.gfx.canvas;
 import ulib.ui.types;
 import ulib.ui.font;

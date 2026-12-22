@@ -27,7 +27,7 @@ DEALINGS IN THE SOFTWARE.
 */
 module ulib.time.timer;
 
-import ulib.sys.dios;
+import ulib.sys;
 
 private
 {

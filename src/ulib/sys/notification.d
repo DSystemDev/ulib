@@ -25,9 +25,9 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
 OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
 THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.notification;
+module ulib.sys.notification;
 
-import ulib.sys.dios.ipc;
+import ulib.sys.ipc;
 
 enum uint NOTIFY_MESSAGE = 1;
 enum uint NOTIFY_REGISTER_DESKTOP = 2;

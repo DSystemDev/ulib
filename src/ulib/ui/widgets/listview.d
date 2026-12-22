@@ -35,7 +35,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.ui.widgets.listview;
 
-import ulib.sys.dios.scancodes;
+import ulib.sys.scancodes;
 import ulib.gfx.canvas;
 import ulib.gfx.image;
 import ulib.ui.types;

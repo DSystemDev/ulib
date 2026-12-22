@@ -43,7 +43,7 @@ module ulib.core.mutex;
 version(X86_64):
 
 import ulib.core.atomic;
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 
 private enum uint SPINS_BEFORE_YIELD = 64;
 

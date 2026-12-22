@@ -25,9 +25,9 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
 OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
 THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.powerctl;
+module ulib.sys.powerctl;
 
-import ulib.sys.dios.ipc;
+import ulib.sys.ipc;
 
 enum uint ACTION_PC_SHUTDOWN = 0;
 enum uint ACTION_PC_REBOOT = 1;
