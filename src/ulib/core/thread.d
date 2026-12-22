@@ -96,7 +96,7 @@ class Thread: Owner
         this.userdata = userdata;
         atomicStore(&running, true);
         initialized = true;
-        threadId = uthreadCreate(&diosThreadFunc, cast(void*)this);
+        threadId = uthreadCreate(&threadFunc, cast(void*)this);
         if (threadId <= 0)
         {
             atomicStore(&running, false);
@@ -107,7 +107,7 @@ class Thread: Owner
     }
     
     // System thread entry point
-    private extern(C) static void diosThreadFunc(void* arg)
+    private extern(C) static void threadFunc(void* arg)
     {
         Thread t = cast(Thread)arg;
         if (t is null)

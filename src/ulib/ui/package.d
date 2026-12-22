@@ -28,7 +28,7 @@ DEALINGS IN THE SOFTWARE.
 module ulib.ui;
 
 /**
- * The UI toolkit for DIOS programs: widgets, layout and an event loop on top of ulib.gfx.
+ * The UI toolkit for Cronus programs: widgets, layout and an event loop on top of ulib.gfx.
  * See README.md in this directory for the design.
  */
 

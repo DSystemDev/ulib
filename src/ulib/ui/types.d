@@ -30,7 +30,7 @@ DEALINGS IN THE SOFTWARE.
  * Basic value types of the UI toolkit: geometry and the event that widgets receive.
  *
  * Widgets never see GFX_EV_* events: UIWindow translates them to UIEvent.
- * Key codes in UIEvent are the SC_* scancodes from ulib.sys.dios.scancodes
+ * Key codes in UIEvent are the SC_* scancodes from ulib.sys.scancodes
  * (E0-extended keys have SC_EXT ORed in, so SC_UP, SC_DELETE etc. work as is).
  */
 module ulib.ui.types;

@@ -204,7 +204,7 @@ align(1) struct USocketInfo
 {
     uint protocol;          // SOC_PROTOCOL_*
     uint state;             // SOC_ST_*
-    uint tcpState;          // TCP only: TCPS_* (dios.net.tcp), else 0
+    uint tcpState;          // TCP only: TCPS_*, else 0
     ushort localPort;       // 0 if not bound
     ushort reserved;
     UInternetAddress peer;  // zeros if there is none (UDP: the default peer)

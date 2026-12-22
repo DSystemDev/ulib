@@ -28,7 +28,7 @@ DEALINGS IN THE SOFTWARE.
 
 /*
  * D translation of stb_truetype v0.7 by Sean Barrett
- * Adapted to DIOS/ulib by Timur Gafarov
+ * Adapted to ulib by Timur Gafarov
  * More information on http://nothings.org/stb/stb_truetype.h
  * Removed:
  * - texture baking API

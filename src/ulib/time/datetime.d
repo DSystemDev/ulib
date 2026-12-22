@@ -86,7 +86,7 @@ struct DateTime
         return DateTime.init;
     }
     
-    /// Converts DIOS timestamp to DateTime.
+    /// Converts Cronus timestamp to DateTime.
     static DateTime fromUDateTime(UDateTime udt) nothrow @nogc
     {
         DateTime dt = {

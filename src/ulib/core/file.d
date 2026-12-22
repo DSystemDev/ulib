@@ -224,7 +224,7 @@ struct File
         info.creationTime = info.modificationTime;
         info.isDirectory = cast(bool)ustat.isDir;
         
-        // Allow everything - DIOS FS doesn't support permissions yet
+        // Allow everything - Cronus FS doesn't support permissions
         uint perms = FilePermission.Read | FilePermission.Write | FilePermission.Execute;
         info.permissions = perms;
 

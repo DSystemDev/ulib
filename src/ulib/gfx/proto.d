@@ -29,7 +29,7 @@ DEALINGS IN THE SOFTWARE.
 module ulib.gfx.proto;
 
 /**
- * DIOS graphics protocol.
+ * Cronus graphics protocol.
  *
  * The system calls of the kernel's graphics subsystem and the structures that go through them.
  *

@@ -88,7 +88,7 @@ enum: uint
     SYS_INT_RAM_FREE = 5
 }
 
-/// 64-bit DIOS timestamp
+/// 64-bit Cronus/DIOS timestamp
 struct UDateTime
 {
     ushort year;
