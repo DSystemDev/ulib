@@ -31,7 +31,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.core.errors;
 
-import ulib.sys.dios;
+import ulib.sys;
 import ulib.core.process;
 import ulib.core.io;
 

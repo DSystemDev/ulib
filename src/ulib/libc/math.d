@@ -27,8 +27,8 @@ DEALINGS IN THE SOFTWARE.
 */
 module ulib.libc.math;
 
-import ulib.sys.dios.mem;
-import ulib.sys.dios.cpu;
+import ulib.sys.mem;
+import ulib.sys.cpu;
 import ulib.libc.stdint;
 import ulib.math.base;
 

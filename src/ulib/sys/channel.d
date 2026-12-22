@@ -25,13 +25,11 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.cpu;
 
-public import ulib.sys.dios.syscall;
+/**
+ * Channel control.
+ * Channels allow programs to print the standard output of other programs.
+ */
+module ulib.sys.channel;
 
-__gshared cpuFeatures = 0;
-
-void _getCPUFeatures() nothrow @nogc
-{
-    cpuFeatures = ucpuFeatures();
-}
+public import ulib.sys.sys2;

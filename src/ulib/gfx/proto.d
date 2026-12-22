@@ -44,7 +44,7 @@ module ulib.gfx.proto;
  * Pixels are 32 bit, 0x00RRGGBB, rows are `stride` bytes apart.
  */
 
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 
 enum ulong SYS_GFX                   = SYS_EXT1;
 enum ulong SYS_GFX_INFO              = SYS_GFX + 0;

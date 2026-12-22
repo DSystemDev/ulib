@@ -59,9 +59,9 @@ DEALINGS IN THE SOFTWARE.
  *
  * When a program exits, its endpoints are closed (senders get IPC_ERR_CLOSED). Use timeouts when you wait for an answer.
  */
-module ulib.sys.dios.ipc;
+module ulib.sys.ipc;
 
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 
 alias IpcEndpoint = ulong;
 

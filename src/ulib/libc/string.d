@@ -27,7 +27,7 @@ DEALINGS IN THE SOFTWARE.
 */
 module ulib.libc.string;
 
-import ulib.sys.dios.alloc;
+import ulib.sys.alloc;
 
 // Internal strtok state
 private __gshared char* strtokState;

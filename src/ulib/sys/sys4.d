@@ -25,9 +25,9 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.sys4;
+module ulib.sys.sys4;
 
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 
 // System calls group 4 (400-499): administrative tasks and privilege level control
 enum ulong SYS_GROUP4      = 400;

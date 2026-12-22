@@ -27,7 +27,7 @@ DEALINGS IN THE SOFTWARE.
 */
 module ulib.math.impl_fma;
 
-import ulib.sys.dios.cpu;
+import ulib.sys.cpu;
 import ulib.core.traits;
 
 // Implementation based on x86_64 FMA3

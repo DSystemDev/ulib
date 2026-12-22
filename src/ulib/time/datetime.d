@@ -31,7 +31,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.time.datetime;
 
-import ulib.sys.dios;
+import ulib.sys;
 import ulib.libc.time;
 
 enum WeekDay: ubyte

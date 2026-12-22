@@ -45,7 +45,7 @@ module ulib.ui.window;
 import ulib.core.ownership;
 import ulib.core.memory;
 import ulib.container.array;
-import ulib.sys.dios;
+import ulib.sys;
 import ulib.gfx.proto;
 import ulib.gfx.window;
 import ulib.gfx.canvas;

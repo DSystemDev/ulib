@@ -31,7 +31,7 @@ import ulib.core.traits;
 import ulib.text.ascii;
 import ulib.libc.stdlib;
 import ulib.libc.errno;
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 
 /// Parses a decimal IPv4 address (X.X.X.X).
 bool parseIpv4(string str, ref UIPv4Addr value) nothrow @nogc

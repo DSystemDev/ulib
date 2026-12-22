@@ -48,7 +48,7 @@ module ulib.ui.app;
 import ulib.core.ownership;
 import ulib.core.memory;
 import ulib.container.array;
-import ulib.sys.dios;
+import ulib.sys;
 import ulib.gfx.proto;
 import ulib.ui.types;
 import ulib.ui.font;

@@ -34,7 +34,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.logger.logger;
 
-import ulib.sys.dios;
+import ulib.sys;
 import ulib.core.io;
 import ulib.core.file;
 import ulib.text.str;

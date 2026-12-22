@@ -32,7 +32,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.core.thread;
 
-import ulib.sys.dios;
+import ulib.sys;
 import ulib.core.ownership;
 import ulib.core.atomic;
 

@@ -25,11 +25,46 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
+module ulib.sys.syscall;
 
 /**
- * Channel control.
- * Channels allow programs to print the standard output of other programs.
+ * Crinus kernel API
  */
-module ulib.sys.dios.channel;
+public
+{
+    import ulib.sys.limits;
+    import ulib.sys.sys0;
+    import ulib.sys.sys1;
+    import ulib.sys.sys2;
+    import ulib.sys.sys3;
+    import ulib.sys.sys4;
+}
 
-public import ulib.sys.dios.sys2;
+// System calls group 5 (500-599): reserved
+enum ulong SYS_GROUP5 = 500;
+
+// System calls group 6 (600-699): reserved
+enum ulong SYS_GROUP6 = 600;
+
+// System calls group 7 (700-799): reserved
+enum ulong SYS_GROUP7 = 700;
+
+// System calls group 8 (800-899): reserved
+enum ulong SYS_GROUP8 = 800;
+
+// System calls group 9 (900-999): reserved
+enum ulong SYS_GROUP9 = 900;
+
+// Extended system calls
+enum ulong SYS_EXT1 = 1000; // Graphics server
+enum ulong SYS_EXT2 = 2000; // General-purpose IPC
+enum ulong SYS_EXT3 = 3000; // Reserved
+enum ulong SYS_EXT4 = 4000; // Reserved
+
+extern(C):
+
+///
+void uthreadReturnStub();
+
+/// Calls a kernel function. Implemented in assembly (sys.s).
+long sys_call(ulong nr, ulong a0, ulong a1, ulong a2) @nogc nothrow;

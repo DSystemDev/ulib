@@ -1,4 +1,4 @@
-; sys.s - DIOS system call stub
+; sys.s - the system call stub
 bits 64
 
 global sys_call

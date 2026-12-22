@@ -25,9 +25,9 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.sys2;
+module ulib.sys.sys2;
 
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 
 // System calls group 2 (200-299): stdout/channel control
 enum ulong SYS_GROUP2    = 200;

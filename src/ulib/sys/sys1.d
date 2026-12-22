@@ -25,10 +25,10 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.sys1;
+module ulib.sys.sys1;
 
-import ulib.sys.dios.syscall;
-import ulib.sys.dios.io;
+import ulib.sys.syscall;
+import ulib.sys.io;
 
 // System calls group 1 (100..199): filesystem and disks control
 enum ulong SYS_GROUP1   = 100;

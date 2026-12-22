@@ -25,20 +25,21 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.mem;
 
-public import ulib.libc.string;
+/// Old package import for backward compatibility
+module ulib.sys.dios;
 
-extern(C):
-
-///
-size_t alignUp(size_t value, size_t alignment) @nogc nothrow
+public
 {
-    return (value + alignment - 1) & ~(alignment - 1);
-}
-
-///
-size_t alignDown(size_t a, size_t alignment) @nogc nothrow
-{
-    return a & ~(alignment - 1);
+    import ulib.sys.alloc;
+    import ulib.sys.channel;
+    import ulib.sys.cpu;
+    import ulib.sys.elf;
+    import ulib.sys.io;
+    import ulib.sys.ipc;
+    import ulib.sys.mem;
+    import ulib.sys.notification;
+    import ulib.sys.powerctl;
+    import ulib.sys.scancodes;
+    import ulib.sys.syscall;
 }

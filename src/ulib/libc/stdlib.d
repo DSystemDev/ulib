@@ -27,8 +27,8 @@ DEALINGS IN THE SOFTWARE.
 */
 module ulib.libc.stdlib;
 
-import ulib.sys.dios.syscall;
-import ulib.sys.dios.alloc;
+import ulib.sys.syscall;
+import ulib.sys.alloc;
 import ulib.text.ascii;
 import ulib.libc.errno;
 import ulib.libc.math;

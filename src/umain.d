@@ -32,9 +32,9 @@ module umain;
  */
 
 import ulib.core.process;
-import ulib.sys.dios.cpu;
-import ulib.sys.dios.alloc;
-import ulib.sys.dios.io;
+import ulib.sys.cpu;
+import ulib.sys.alloc;
+import ulib.sys.io;
 import ulib.random.random;
 import ulib.text.ascii;
 

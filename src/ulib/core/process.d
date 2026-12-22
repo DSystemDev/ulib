@@ -27,7 +27,7 @@ DEALINGS IN THE SOFTWARE.
 */
 module ulib.core.process;
 
-import ulib.sys.dios.syscall;
+import ulib.sys.syscall;
 import ulib.container.array;
 
 alias _AtexitCallback = extern(C) void function();

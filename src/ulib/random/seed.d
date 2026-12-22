@@ -35,7 +35,7 @@ DEALINGS IN THE SOFTWARE.
  */
 module ulib.random.seed;
 
-import ulib.sys.dios;
+import ulib.sys;
 import ulib.time.datetime;
 
 /**

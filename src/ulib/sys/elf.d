@@ -27,7 +27,7 @@ For more information, please refer to <https://unlicense.org>
 /*
  * ELF64 section reader
  */
-module ulib.sys.dios.elf;
+module ulib.sys.elf;
 
 @nogc nothrow pure:
 

@@ -25,46 +25,36 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 */
-module ulib.sys.dios.syscall;
 
 /**
- * DIOS kernel API
+ * System limits.
  */
-public
-{
-    import ulib.sys.dios.limits;
-    import ulib.sys.dios.sys0;
-    import ulib.sys.dios.sys1;
-    import ulib.sys.dios.sys2;
-    import ulib.sys.dios.sys3;
-    import ulib.sys.dios.sys4;
-}
+module ulib.sys.limits;
 
-// System calls group 5 (500-599): reserved
-enum ulong SYS_GROUP5 = 500;
+// Filesystem
+enum uint FS_PATH_MAX = 256;
+enum uint FS_NAME_MAX = 32;
+enum uint FS_MAX_MOUNTS = 32;
 
-// System calls group 6 (600-699): reserved
-enum ulong SYS_GROUP6 = 600;
+// Process
+enum uint  PROC_NAME_MAX = 64;
+enum uint  PROC_PATH_MAX = FS_PATH_MAX;
+enum ulong PROC_ARGS_MAX = 256;
+enum ulong PROC_IMAGE_MIN = 0x400000;
+enum ulong PROC_IMAGE_MAX = 0x40000000;
+enum ulong PROC_STACK_TOP = 0x80000000;
+enum uint  PROC_STACK_PAGES = 16;
+enum uint  PROC_THREAD_STACK_SLOTS = 64;
+enum uint  PROC_THREAD_STACK_PAGES = 16;
+enum uint  PROC_THREAD_STACK_STRIDE_PAGES = PROC_THREAD_STACK_PAGES + 1; // one unmapped guard page
+enum ulong PROC_THREAD_STACK_BASE = PROC_STACK_TOP - cast(ulong)(PROC_STACK_PAGES + PROC_THREAD_STACK_SLOTS * PROC_THREAD_STACK_STRIDE_PAGES) * 4096;
+enum ulong PROC_HEAP_BASE  = PROC_IMAGE_MAX;
+enum ulong PROC_SHM_BASE   = 0x70000000; // shared memory window
+enum ulong PROC_SHM_LIMIT  = PROC_THREAD_STACK_BASE;
+enum ulong PROC_SHM_AUDIO_SIZE  = 16UL * 1024 * 1024;
+enum ulong PROC_SHM_GFX_LIMIT   = PROC_SHM_LIMIT - PROC_SHM_AUDIO_SIZE;
+enum ulong PROC_SHM_AUDIO_BASE  = PROC_SHM_GFX_LIMIT;
 
-// System calls group 7 (700-799): reserved
-enum ulong SYS_GROUP7 = 700;
-
-// System calls group 8 (800-899): reserved
-enum ulong SYS_GROUP8 = 800;
-
-// System calls group 9 (900-999): reserved
-enum ulong SYS_GROUP9 = 900;
-
-// Extended system calls
-enum ulong SYS_EXT1 = 1000; // Graphics server
-enum ulong SYS_EXT2 = 2000; // General-purpose IPC
-enum ulong SYS_EXT3 = 3000; // Reserved
-enum ulong SYS_EXT4 = 4000; // Reserved
-
-extern(C):
-
-///
-void uthreadReturnStub();
-
-/// Calls a kernel function. Implemented in assembly (sys.s).
-long sys_call(ulong nr, ulong a0, ulong a1, ulong a2) @nogc nothrow;
+// Block devices
+enum uint BLK_MAX_DEVICES = 8;
+enum uint BLK_MAX_PARTITIONS = 32;
