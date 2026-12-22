@@ -29,6 +29,7 @@ module ulib.sys.sys1;
 
 import ulib.sys.syscall;
 import ulib.sys.io;
+import ulib.sys.sys0;
 
 // System calls group 1 (100..199): filesystem and disks control
 enum ulong SYS_GROUP1   = 100;
@@ -240,6 +241,7 @@ long ureadfull(int fd, void* buffer, size_t len) @nogc nothrow
         if (n == 0)
             break;
         total += cast(size_t)n;
+        uyield();
     }
     return cast(long)total;
 }
